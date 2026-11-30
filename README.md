@@ -1,2 +1,5 @@
-# kavitha
-Digital visiting card — Kavitha [cb:5f5600fe-0b89-49d4-aea9-e5e41002b4ab]
+# Kavitha — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/kavitha/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
